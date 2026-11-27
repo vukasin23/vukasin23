@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Vukašin 👋
 
-<!--
-**vukasin23/vukasin23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Software Developer and founder of **[Vygo Agency](https://vygo.agency)**, based in Belgrade, Serbia.
 
-Here are some ideas to get you started:
+With a background in Electrical & Computer Engineering and System Administration, I focus on building software, AI integrations, and automation systems that solve real-world business problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔭 What I'm currently working on
+
+- **MCP Servers:** Connecting AI assistants with financial systems, POS platforms, payment providers, and Google Workspace.
+- **Business Automation:** Building custom internal tools, automated reporting systems, and intelligent workflows.
+- **Backend Development:** Developing REST APIs with ASP.NET Core, Entity Framework Core, and Clean Architecture.
+- **Vygo Agency:** Developing websites, custom web applications, and automation solutions for businesses.
+
+### 🛠️ Technologies & Tools
+
+**Backend:** C# · .NET · ASP.NET Core · Entity Framework Core
+
+**Frontend:** JavaScript · TypeScript · React · Next.js
+
+**Databases:** SQL Server · PostgreSQL · MySQL · Supabase
+
+**AI & Integrations:** MCP · Claude · REST APIs · SOAP · OAuth 2.0
+
+**Infrastructure:** Docker · Linux · VPS · Vercel
+
+**Development:** JetBrains Rider · Git · macOS
+
+### 📫 How to reach me
+
+- 🌐 Website: [vygo.agency](https://vygo.agency)
+- 💼 LinkedIn: [Vukašin Garić](https://www.linkedin.com/in/vukasin-garic-b70174233/)
+- 📧 Email: [vukasingaric23@gmail.com](mailto:vukasingaric23@gmail.com)
+
+*Open to international collaborations, freelance projects, and software engineering opportunities.*
